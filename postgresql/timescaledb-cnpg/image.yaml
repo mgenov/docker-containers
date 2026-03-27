@@ -1,6 +1,6 @@
 registry: clouway
 image: timescaledb-cnpg
-tag: 17-bookworm
+tag: 17-bookworm-rev1
 platforms:
   - linux/amd64
   - linux/arm64
